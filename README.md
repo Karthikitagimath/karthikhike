@@ -1,4 +1,4 @@
-# karthikhike
+
 # 💫 About Me:
 i'm currently learning skills and looking for high paying jobs<br>
 
